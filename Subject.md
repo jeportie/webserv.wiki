@@ -1,8 +1,6 @@
 # Webserv
 
-## C’est le moment de comprendre pourquoi les URLs
-
-## commencent par HTTP!
+## C’est le moment de comprendre pourquoi les URLs commencent par HTTP!
 
 ```
 Résumé:
@@ -25,7 +23,6 @@ Version: 21.
    - III.3 Fichier de configuration
 - IV Partie bonus
 - V Rendu et peer-evaluation
-
 
 # Chapitre I
 
