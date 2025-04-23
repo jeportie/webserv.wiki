@@ -1,7 +1,5 @@
 ![ChatGPT Image Apr 23, 2025, 11_06_55 PM](https://github.com/user-attachments/assets/c6dc8397-3249-4fe6-b951-dca0fb7bd26f)
 
-Parfait, décomposons et connectons chaque composant de l'écosystème des conteneurs Linux, du plus bas niveau jusqu'à l’orchestration avec Kubernetes :
-
 ---
 
 ## 1. **Primitives du noyau Linux**
