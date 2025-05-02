@@ -1,5 +1,3 @@
-Welcome to the webserv wiki!
-
 # Webserv - HTTP Server Implementation
 
 ## Overview
